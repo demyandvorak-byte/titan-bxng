@@ -1,0 +1,3 @@
+module.exports=[67785,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(30612);a.n(d("[project]/clients/titan-bxng/site/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},65392,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(30612);a.n(d("[project]/clients/titan-bxng/site/node_modules/next/dist/client/components/builtin/global-error.js"))},47865,a=>{"use strict";a.i(67785);var b=a.i(65392);a.n(b)},56802,a=>{a.n(a.i(47865))}];
+
+//# sourceMappingURL=0~on_next_dist_client_components_builtin_global-error_0x_jxxd.js.map

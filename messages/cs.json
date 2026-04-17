@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "home": "Domů",
+    "directions": "Směry",
+    "schedule": "Rozvrh",
+    "account": "Můj účet",
+    "events": "Události",
+    "about": "O nás",
+    "book": "Zapsat se"
+  },
+  "hero": {
+    "title": "FORGE YOUR LIMITS",
+    "subtitle": "Profesionální bojové sporty v Praze. Boxing, MMA, BJJ, Kickbox, Muay Thai.",
+    "cta": "Bezplatná zkušební lekce",
+    "ctaSecondary": "Prohlédnout rozvrh"
+  },
+  "disciplines": {
+    "title": "Naše disciplíny",
+    "subtitle": "Pět cest k dokonalosti. Každá disciplína tě posune dál."
+  },
+  "directions": {
+    "boxing": {
+      "name": "Box",
+      "desc": "Klasický anglický box. Technika, rychlost, síla.",
+      "fullDesc": "Box je základ všech bojových umění. Naše tréninky kombinují techniku úderů, pohybovou práci a kondici. Vhodné pro začátečníky i pokročilé.",
+      "benefits": ["Rozvoj reflexů a rychlosti", "Celkový kardiovaskulární trénink", "Sebeobraná technika", "Mentální disciplína a fokus"]
+    },
+    "mma": {
+      "name": "MMA",
+      "desc": "Smíšená bojová umění. Kompletní bojovník.",
+      "fullDesc": "MMA kombinuje prvky boxu, wrestlingu, BJJ a dalších bojových umění. Naše tréninky tě připraví na boj ve stoji i na zemi.",
+      "benefits": ["Komplexní bojová příprava", "Práce v klinči a strháváni", "Grappling a ground game", "Strategické myšlení v boji"]
+    },
+    "bjj": {
+      "name": "BJJ",
+      "desc": "Brazilské jiu-jitsu. Práce na zemi, submissions.",
+      "fullDesc": "Brazilské jiu-jitsu je umění práce na zemi. Naučíš se kontrolovat soupeře, aplikovat páky a škrcení. Technika nad silou.",
+      "benefits": ["Páky a submise", "Práce na zemi a pozice", "Obraná technika bez síly", "Soutěžní příprava (gi/no-gi)"]
+    },
+    "kickboxing": {
+      "name": "Kickbox",
+      "desc": "Kombinace boxu a kopů. Dynamická disciplína.",
+      "fullDesc": "Kickbox spojuje techniku boxerských úderů s kopáním nohama. Dynamický a intenzivní sport pro celkový rozvoj těla.",
+      "benefits": ["Kombinace paží a nohou", "Výbušná síla a rychlost", "Burnout tréninky", "Soutěžní forma i fitness"]
+    },
+    "muaythai": {
+      "name": "Muay Thai",
+      "desc": "Thajský box. Osm zbraní těla.",
+      "fullDesc": "Muay Thai je thajské národní umění. Využívá pěsti, lokty, kolena a nohy — osm zbraní těla. Jeden z nejkompletnějších bojových sportů.",
+      "benefits": ["Osm zbraní těla (údery, lokty, kolena, kopy)", "Klinčová práce a clinch strikes", "Thajská tradice a filozofie", "Profesionální příprava na ringové zápasy"]
+    }
+  },
+  "pricing": {
+    "title": "Ceník",
+    "subtitle": "Transparentní ceny bez skrytých poplatků",
+    "single": "Jednorázový vstup",
+    "monthly": "Měsíční permanentka",
+    "personal": "Osobní trénink",
+    "kids": "Dětské skupiny",
+    "women": "Fitbox pro ženy",
+    "from": "od",
+    "perSession": "/ vstup",
+    "perMonth": "/ měsíc",
+    "onRequest": "na dotaz",
+    "cta": "Zapsat se",
+    "mostPopular": "Nejoblíbenější"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Přijď nás navštívit nebo nám napiš",
+    "address": "Adresa",
+    "hours": "Otevírací doba",
+    "hoursValue": "Po–Pá 09:00–21:00",
+    "phone": "Telefon",
+    "email": "Email",
+    "instagram": "Instagram",
+    "getDirections": "Zobrazit na mapě",
+    "formName": "Vaše jméno",
+    "formEmail": "E-mailová adresa",
+    "formMessage": "Vaše zpráva",
+    "formSend": "Odeslat zprávu"
+  },
+  "about": {
+    "title": "O TITAN BXNG",
+    "subtitle": "Příběh síly, disciplíny a komunity",
+    "storyTitle": "Náš příběh",
+    "storyText": "TITAN BOXING GYM vznikl z vášně pro bojové sporty a touhy vytvořit místo, kde se může každý rozvíjet — bez ohledu na úroveň. Jsme komunita lidí, kteří věří, že sport mění životy.",
+    "storyText2": "Naše tělocvična v Praze nabízí profesionální vybavení, zkušené trenéry a přátelskou atmosféru. Trénujeme děti i dospělé, začátečníky i závodní sportovce.",
+    "valuesTitle": "Naše hodnoty",
+    "values": {
+      "discipline": { "title": "Disciplína", "desc": "Každý trénink je krok k lepší verzi sebe sama." },
+      "community": { "title": "Komunita", "desc": "Jsme rodina, která se navzájem podporuje." },
+      "excellence": { "title": "Excelence", "desc": "Maximální kvalita tréninku bez kompromisů." },
+      "respect": { "title": "Respekt", "desc": "Respekt k trenérovi, soupeři i sobě samému." }
+    },
+    "rulesTitle": "Pravidla klubu",
+    "rules": [
+      "Přicházejte na trénink včas a připraveni",
+      "Respektujte trenéry a ostatní členy",
+      "Dbejte na hygienu — čisté úbory a chrániče",
+      "Hlaste absence alespoň 24 hodin předem",
+      "Nový na tréninku? Řekněte to trenérovi"
+    ],
+    "freezeTitle": "Zmrazení permanentky",
+    "freezeText": "Permanentka může být zmrazena na žádost maximálně 1x za 3 měsíce na dobu 2 týdnů. Žádost podávejte emailem na info@titanboxing.cz.",
+    "refundTitle": "Vrácení peněz",
+    "refundText": "Vrácení permanentky je možné do 7 dnů od zakoupení při nevyužití. Po uplynutí 7 dnů se permanentka nevrací.",
+    "teamTitle": "Náš tým"
+  },
+  "schedule": {
+    "title": "Rozvrh",
+    "subtitle": "Najdi svůj trénink",
+    "filterSport": "Disciplína",
+    "filterTrainer": "Trenér",
+    "filterAge": "Věková skupina",
+    "all": "Všechny",
+    "adults": "Dospělí",
+    "kids": "Děti",
+    "women": "Ženy",
+    "book": "Rezervovat",
+    "duration": "min",
+    "noResults": "Žádné tréninky neodpovídají filtru"
+  },
+  "events": {
+    "title": "Události & Turnaje",
+    "subtitle": "Poměř se s ostatními. Ukažte svůj výkon.",
+    "upcoming": "Nadcházející",
+    "past": "Proběhlé",
+    "openRing": "Open Ring",
+    "openRingDesc": "Otevřené turnaje pro všechny úrovně. Přijďte se změřit s ostatními.",
+    "register": "Registrovat se",
+    "learnMore": "Více informací",
+    "noUpcoming": "Momentálně nejsou naplánované žádné události. Sledujte nás na Instagramu."
+  },
+  "account": {
+    "title": "Můj účet",
+    "subtitle": "Přihlaš se a spravuj svůj tréninkový plán",
+    "login": "Přihlásit se",
+    "logout": "Odhlásit se",
+    "email": "E-mail",
+    "password": "Heslo",
+    "forgotPassword": "Zapomněli jste heslo?",
+    "noAccount": "Nemáte účet?",
+    "register": "Zaregistrujte se",
+    "subscription": "Permanentka",
+    "subscriptionActive": "Aktivní",
+    "subscriptionExpired": "Expirovaná",
+    "remaining": "Zbývá vstupů",
+    "nextSession": "Příští trénink",
+    "history": "Historie návštěv",
+    "validUntil": "Platí do",
+    "bookSession": "Rezervovat trénink",
+    "dashboard": "Přehled"
+  },
+  "common": {
+    "learnMore": "Zjistit více",
+    "bookTrial": "Zkušební lekce zdarma",
+    "back": "Zpět",
+    "loading": "Načítám...",
+    "error": "Nastala chyba. Zkuste to prosím znovu.",
+    "comingSoon": "Brzy k dispozici"
+  },
+  "footer": {
+    "tagline": "Profesionální bojové sporty v Praze",
+    "rights": "Všechna práva vyhrazena",
+    "privacy": "Ochrana osobních údajů",
+    "terms": "Podmínky použití"
+  }
+}

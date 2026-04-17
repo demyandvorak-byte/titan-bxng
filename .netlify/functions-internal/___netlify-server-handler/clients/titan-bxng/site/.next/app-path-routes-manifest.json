@@ -1,0 +1,13 @@
+{
+  "/[locale]/about/page": "/[locale]/about",
+  "/[locale]/account/page": "/[locale]/account",
+  "/[locale]/directions/[slug]/page": "/[locale]/directions/[slug]",
+  "/[locale]/directions/page": "/[locale]/directions",
+  "/[locale]/events/page": "/[locale]/events",
+  "/[locale]/page": "/[locale]",
+  "/[locale]/schedule/page": "/[locale]/schedule",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}
